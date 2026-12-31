@@ -2,15 +2,15 @@
 
 *December 2026 · Emre Tuncbilek*
 
-LinkedIn is where you describe the work you have done. GitHub is where you leave the work itself.
+LinkedIn is where you describe the work you have done. GitHub is where you share and prove it.
 
-For twenty years, that split made sense. Programmers had code, and code needed a place to live where versions could be tracked and bugs could be rolled back. Everyone else had slides, spreadsheets, memos, and policy documents. Those stayed locked inside company drives, and when you changed jobs, you left them behind. All you carried to your next employer was a summary on LinkedIn saying that you had been busy, effective, and cross-functional.
+Up until now, that split made sense. Developers worked on shared code, and shared code needed a place to live where versions could be tracked and bugs could be rolled back. Everyone else had slides, spreadsheets, PDFs and emails. Those stayed locked inside laptops and company drives, and when multiple people had to work on the same document, it got messy. Web-based productivity suites solved the synchronisation problem and race conditions but didn't break the silos. We all describe our titles and what we do on LinkedIn, but nothing shows cadence or patterns of work.
 
 That arrangement is quietly breaking down.
 
-The shift is not happening because non-engineers suddenly need to learn Python. It is happening because the two things LinkedIn used to sell (a polished description of your competence, and a record of your job titles) are losing signal fast, while the kind of work everyone does is starting to look a lot more like writing and maintaining shared systems.
+The shift is happening because the two things LinkedIn used to sell (a polished description of your competence, and a record of your job titles) are losing signal fast, while the kind of work everyone does is starting to look a lot more like writing and maintaining shared systems.
 
-If you are a knowledge worker, the smartest career move you can make right now is not optimising your headline. It is starting a second brain on GitHub and building your work in public, or in shared version-controlled spaces with your team. That applies to strategists, operators, finance leads, designers, and writers. Most of all, it applies to people working in HR, People & Culture, and recruitment.
+If you are not an engineer, the smartest career move you can make right now is starting a second brain on a private GitHub repo, or in shared version-controlled spaces with your team, while publishing your ideas and contributing to your professional community. That applies to strategists, operators, finance leads, designers, and writers. Most of all, it applies to people working in HR, People & Culture, and recruitment.
 
 ## Why the résumé stopped carrying signal
 
@@ -24,9 +24,9 @@ GitHub happens to hold a surprisingly honest version of that proof. On GitHub, y
 
 That is a much harder signal to fake than a bullet point that reads "spearheaded stakeholder alignment".
 
-There is also something refreshing about the honesty of a GitHub history. It does not reward noise, selfies, or breathless announcements about being "humbled and thrilled". It rewards steady, useful work. You can see whether a person fixes small broken things, writes clear explanations, responds calmly to feedback, and finishes what they start.
+There is also something refreshing about the honesty of a GitHub history. It rewards steady, useful work instead of noise, selfies, or breathless announcements about being humbled and thrilled. You can see whether a person fixes small broken things, writes clear explanations, responds calmly to feedback, and finishes what they start.
 
-In a world flooded with polished claims, a trail of accepted work is quietly persuasive.
+These days LinkedIn seems to be flooded with polished claims, whereas on GitHub a trail of accepted work is quietly persuasive. It's a bit ironic that both LinkedIn and GitHub are owned by Microsoft. Should they just merge both?
 
 ## Moving your second brain out of private silos
 
