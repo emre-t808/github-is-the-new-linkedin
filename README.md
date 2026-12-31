@@ -33,7 +33,7 @@ These days LinkedIn seems to be flooded with polished claims, whereas on GitHub 
 
 ---
 
-*Emre Tuncbilek is a people and culture leader who builds, based in London, United Kingdom. Read the canonical web edition at [emretuncbilek.com](https://emretuncbilek.com/writing/github-is-the-new-linkedin), or find him on [GitHub](https://github.com/emre-t808) and [LinkedIn](https://www.linkedin.com/in/emretuncbilek).*
+*Hey there, I'm Emre Tuncbilek and it was a joy to see you reading this far. I love whatever it takes to build scale ups with a focus on people and culture side. If these topics sound interesting, let's get in touch. I'm based in London, United Kingdom but travel a lot. In case for some strange reason you want to read this again on [GitHub](https://github.com/emre-t808/github-is-the-new-linkedin), or find me on [emretuncbilek.com](https://emretuncbilek.com/emretuncbilek), [GitHub](https://github.com/emre-t808), and [LinkedIn](https://www.linkedin.com/in/emretuncbilek/).*
 
 ## Notes
 
