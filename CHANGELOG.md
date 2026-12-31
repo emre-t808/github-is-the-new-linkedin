@@ -2,6 +2,13 @@
 
 This repository uses feature branches, pull requests, merge commits, and change notes so readers can see how GitHub and version control work in practice alongside the essays. Every revision and future part of the series is recorded below.
 
+## 2027-01-01: Rename appendix and link terms to definitions (PR #4)
+
+- Renamed *Questions readers often ask* to *In case you are curious* in `README.md`.
+- Added a `Definitions` section covering seven key terms (`race conditions`, `second brain`, `repo`, `version control`, `commit`, `pull request`, `merge`) and linked the first occurrence of each term in the essay directly to its definition anchor.
+- Moved the commit and pull request glossary out of `Notes` into `Definitions` to avoid duplication.
+- Applied the same heading and anchor-link convention across draft Parts 2 through 6 in Essay Studio.
+
 ## 2027-01-01: Update author footer (PR #3)
 
 - Updated the author footer bio in `README.md` to a warmer first-person note with links to the repository, `emretuncbilek.com/emretuncbilek`, GitHub, and LinkedIn.
