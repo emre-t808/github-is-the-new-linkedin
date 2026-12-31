@@ -2,6 +2,11 @@
 
 This repository uses feature branches, pull requests, merge commits, and change notes so readers can see how GitHub and version control work in practice alongside the essays. Every revision and future part of the series is recorded below.
 
+## 2027-01-01: Bold closing lines (PR #2)
+
+- Bolded the closing lines of Part 1 in `README.md` ("It's a bit ironic that both LinkedIn and GitHub are owned by Microsoft. Should they just merge both?").
+- Applied the same bold closing-line convention across draft Parts 2 through 6 for consistency across the full series.
+
 ## 2027-01-01: Part 1 finalised and series split (PR #1)
 
 - Split the original single draft into a six-part series and trimmed `README.md` to Part 1 (*GitHub is the New LinkedIn*: Opening and *Why the résumé stopped carrying signal*).

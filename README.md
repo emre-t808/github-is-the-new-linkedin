@@ -28,8 +28,8 @@ There is also something refreshing about the honesty of a GitHub history. It rew
 
 These days LinkedIn seems to be flooded with polished claims, whereas on GitHub a trail of accepted work is quietly persuasive.
 
-It's a bit ironic that both LinkedIn and GitHub are owned by Microsoft.
-Should they just merge both?
+**It's a bit ironic that both LinkedIn and GitHub are owned by Microsoft.**
+**Should they just merge both?**
 
 ---
 
